@@ -6,10 +6,10 @@
   "description": "Insert standard Unicode emoji with local search, variants, favorites, and optional shortcode suggestions.",
   "publisher": {
     "name": "Denote",
-    "url": "https://github.com/mbianchidev/denote"
+    "url": "https://github.com/denote-io/denote"
   },
   "license": "MIT AND Unicode-3.0",
-  "repository": "https://github.com/mbianchidev/denote",
+  "repository": "https://github.com/denote-io/denote-emoji-picker",
   "icon": "icon.svg",
   "category": "editor-writing",
   "compatibility": {
