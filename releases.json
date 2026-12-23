@@ -4,7 +4,7 @@
     "sourceCommit": "12e9d26ff8879b6498efb12274e70ea6cf8e6730",
     "kind": "historical",
     "artifact": {
-      "url": "https://raw.githubusercontent.com/mbianchidev/denote/12e9d26ff8879b6498efb12274e70ea6cf8e6730/plugin-artifacts/denote.emoji-picker-0.1.0.tgz",
+      "url": "https://raw.githubusercontent.com/denote-io/denote/12e9d26ff8879b6498efb12274e70ea6cf8e6730/plugin-artifacts/denote.emoji-picker-0.1.0.tgz",
       "sha256": "c4b4a466ebaa4e06e7dfcc023258272909229cebb68f53e849cefdd4e27f86bd",
       "sizeBytes": 105317
     }
@@ -15,7 +15,7 @@
     "kind": "source",
     "sourcePath": "plugins/emoji-picker",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.1.4/denote.emoji-picker-0.1.1.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.1.4/denote.emoji-picker-0.1.1.tgz",
       "sha256": "501acb6a911f2aa85fd47adc8709fd867d3482b495209dc490cd4b54aca0dbf6",
       "sizeBytes": 105317
     }
@@ -26,7 +26,7 @@
     "kind": "source",
     "sourcePath": "plugins/emoji-picker",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.9.0/denote.emoji-picker-0.1.3.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.9.0/denote.emoji-picker-0.1.3.tgz",
       "sha256": "442a2737c78f971db58a4fb6d8405a05bf997b5475496b7986ce579e682f95d0",
       "sizeBytes": 105664
     }
@@ -37,7 +37,7 @@
     "kind": "source",
     "sourcePath": "plugins/emoji-picker",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.8.3/denote.emoji-picker-0.1.2.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.8.3/denote.emoji-picker-0.1.2.tgz",
       "sha256": "cb76b9626f25aab7605ab6a90f43abad89655f68665bf6df6771b1d047ab6841",
       "sizeBytes": 105659
     }
