@@ -47,7 +47,7 @@ Published versions are immutable. To release a change:
 ## History
 
 This plugin was developed in `plugins/emoji-picker` of
-[mbianchidev/denote](https://github.com/mbianchidev/denote), whose history for
+[denote-io/denote](https://github.com/denote-io/denote), whose history for
 this directory is preserved here. `releases.json` records every version
 published from that repository, with its source commit there, original asset
 URL, size, and SHA-256 digest.
@@ -55,7 +55,7 @@ URL, size, and SHA-256 digest.
 [v0.1.3](https://github.com/denote-io/denote-emoji-picker/releases/tag/v0.1.3) republishes the identical archive Denote
 already offers (`442a2737c78f971db58a4fb6d8405a05bf997b5475496b7986ce579e682f95d0`, 105664 bytes),
 built from source commit `4e180efefe2801ac3b200c0b9915dc093990b4ff` in
-mbianchidev/denote. The source in this repository is unchanged from that commit.
+denote-io/denote. The source of that version is unchanged from that commit.
 
 That archive was built against the plugin SDK as of its source commit, which
 predates SDK v0.1.0. Rebuilding with SDK v0.1.0 therefore produces different
